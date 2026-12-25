@@ -1,0 +1,20 @@
+{
+  "name": "publedia",
+  "displayName": "Publedia",
+  "version": "0.1.0",
+  "description": "Plan social media posts, turn an article into drafts, review results, find out why a post failed and sort comments, in your Publedia workspace. Claude writes drafts; you schedule and publish.",
+  "author": {
+    "name": "Publedia",
+    "email": "support@publedia.com",
+    "url": "https://publedia.com"
+  },
+  "homepage": "https://publedia.com",
+  "repository": "https://github.com/publedia/publedia-plugin",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "content-calendar", "instagram", "linkedin", "bluesky", "threads"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://publedia.com/help/integrations/connect-ai-tools-with-mcp",
+  "supportUrl": "https://publedia.com/contact",
+  "privacyPolicyUrl": "https://publedia.com/legal/privacy",
+  "termsOfServiceUrl": "https://publedia.com/legal/terms"
+}

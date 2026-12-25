@@ -1,0 +1,12 @@
+{
+  "name": "publedia",
+  "description": "The Publedia plugin for Claude.",
+  "owner": { "name": "Publedia", "url": "https://publedia.com" },
+  "plugins": [
+    {
+      "name": "publedia",
+      "source": "./",
+      "description": "Plan, draft and review social media posts in your Publedia workspace."
+    }
+  ]
+}
