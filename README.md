@@ -4,7 +4,7 @@ Plan social media posts, turn an article into drafts, review results, find out w
 
 Claude writes drafts. You check them, and you schedule and publish them in Publedia.
 
-![Publedia logo](logo.png)
+![Publedia logo](.claude-plugin/icon.png)
 
 ## Skills
 

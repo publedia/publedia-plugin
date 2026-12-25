@@ -12,7 +12,7 @@
   "repository": "https://github.com/publedia/publedia-plugin",
   "license": "MIT",
   "keywords": ["social-media", "scheduling", "content-calendar", "instagram", "linkedin", "bluesky", "threads"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://publedia.com/help/integrations/connect-ai-tools-with-mcp",
   "supportUrl": "https://publedia.com/contact",
   "privacyPolicyUrl": "https://publedia.com/legal/privacy",
