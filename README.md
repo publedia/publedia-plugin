@@ -2,7 +2,7 @@
 
 Plan social media posts, turn an article into drafts, review results, find out why a post failed and sort comments, in your [Publedia](https://publedia.com) workspace.
 
-Claude writes drafts. You check them, and you schedule and publish them in Publedia.
+Claude writes drafts. It schedules or publishes only if you allow that, and only after you approve the post in Publedia.
 
 ![Publedia logo](.claude-plugin/icon.png)
 
@@ -39,8 +39,9 @@ When you sign in, Publedia shows what Claude will be able to do, and you allow o
 - read posts, the calendar, channels, comments and results of the workspace you choose
 - create and edit drafts
 - pause automations
+- schedule and publish, if you select those permissions, which are off by default
 
-It cannot schedule, publish, retry or reply. Its access is never more than your own role allows. Disconnect it at any time under **Settings**, **AI apps**.
+Nothing is scheduled or published until you open the approval link, sign in to Publedia and approve that post. TikTok posts arrive as drafts in your TikTok inbox, and LinkedIn posts you publish yourself in Publedia. It does not reply to comments or retry failed posts. Its access is never more than your own role allows. Disconnect it at any time under **Settings**, **AI apps**.
 
 ## Data
 
